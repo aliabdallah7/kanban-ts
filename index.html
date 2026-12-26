@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>Kanban</h1>
+        <button id="addBtn" aria-label="Add task">+</button>
+      </div>
+    </header>
+
+    <main class="container" id="board"></main>
+
+    <footer>Made with ❤️ by Ali Abdallah</footer>
+
+    <dialog id="modal">
+      <form id="taskForm">
+        <h2 id="modalTitle">Create New Task</h2>
+        <label
+          >Task Title *
+          <input id="title" placeholder="What needs to be done?" />
+        </label>
+        <small id="error"></small>
+        <div class="row">
+          <label
+            >Priority
+            <select id="priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </label>
+          <label>Due Date <input type="date" id="dueDate" /></label>
+        </div>
+        <label
+          >Description
+          <textarea
+            id="description"
+            rows="3"
+            maxlength="500"
+            placeholder="Add more details about this task..."
+          ></textarea>
+        </label>
+        <small id="counter">0/500</small>
+        <div class="row">
+          <button type="button" id="cancelBtn">Cancel</button>
+          <button type="submit" id="saveBtn" class="primary">+ Add Task</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="dist/main.js"></script>
+  </body>
+</html>
